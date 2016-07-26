@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+[The Best Time Ever app tracks your productivity level throughout the day. Discover your most and least productive times throughout the day. Reduce procrastination and unleash your productivity.]
 
 #### Audience
-[who is this app targeting?]
+[This app targets people who want to accomplish more. From teenagers to adults, the app is free for use.]
 
 #### Experience
-[how will your users interact with this app?]
+[Users will input how they are feeling about every hour for one day. The users will choose to open the app because they are keen to improve their levels of productivity in their lives. Users should feel a new sense of control in how they manage their workloads as well as finding the work-life balance that is vital in this day and age. ]
 
 [Back to top ^](#)
 
