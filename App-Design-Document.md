@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[The Best Time Ever app tracks your productivity level throughout the day. Discover your most and least productive times throughout the day. Reduce procrastination and unleash your productivity.]
+The Best Time Ever app tracks your productivity level throughout the day. Discover your most and least productive times throughout the day. **Reduce procrastination and unleash your productivity.**
 
 #### Audience
-[This app targets people who want to accomplish more. From teenagers to adults, the app is free for use.]
+This app targets people who want to accomplish more. From teenagers to adults, the app is free for use.]
 
 #### Experience
-[Users will input how they are feeling about every hour for one day. The users will choose to open the app because they are keen to improve their levels of productivity in their lives. Users should feel a new sense of control in how they manage their workloads as well as finding the work-life balance that is vital in this day and age. ]
+Users will input how they are feeling about every hour for one day. The users will choose to open the app because they are keen to improve their levels of productivity in their lives. Users should feel a new sense of control in how they manage their workloads as well as finding the work-life balance that is vital in this day and age. 
 
 [Back to top ^](#)
 
@@ -35,21 +35,23 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Input feeling
+* Results + Graph
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Charts
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * 2UI PickerViews, Table View, Graph View
 * View Controllers
-  * [list all view controllers you will need]
+  * Input feeling
+  * Results + Graph
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* Save user time, feeling
 
 [Back to top ^](#)
 
@@ -58,26 +60,27 @@
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
+#### Day 1
 _planing your app_
-* [goals for the week]
+* Begin working on saving data to realm and firebase
+* List results in table view
 
-#### Week 2
+#### Day 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Finish saving data to realm and firebase
 
-#### Week 3
-* [goals for the week]
+#### Day 3
+* Add feature to share the data
 
-#### Week 4
-* [goals for the week, should be finishing all core features]
+#### Day 4
+* Polish UI, add beautiful designs
 
-#### Week 5
+#### Day 5
 _starting the polish_
-* [goals for the week]
+* Make the start page look nice
 
-#### Week 6
+#### Day 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Screenshots, final tests on the app ayyyyy
 
 [Back to top ^](#)
